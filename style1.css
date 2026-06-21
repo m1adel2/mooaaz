@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.portfolio {
+  margin: 50px;
+  text-align: center;
+}
+
+.portfolio h2 {
+  margin-bottom: 30px;
+}
+
+
+.cards {
+  display: flex;
+  flex-wrap: wrap; 
+  width: 500px;
+}
+
+.card {
+  background: #222;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: left;
+  margin-right: 3px;
+  display: block;
+  width: 500px;
+  
+}
+
+.card h3 {
+  margin: 10px;
+  color: #90ee90; 
+}
+
+.card button {
+  background: purple;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cta {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.cta p {
+  margin: 10px ;
+}
+
+.cta button {
+  margin: 5px;
+  background: #444;
+  color: #fff;
+  border: none;
+  padding: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.lk{
+  height: 45px;
+  width: 45px;
+}
+
+.gh{
+  margin-left: 45px;
+}
